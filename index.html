@@ -53,7 +53,104 @@ main{padding-top:24px}
 .donor-amount{font-weight:700;color:var(--orange);white-space:nowrap;font-variant-numeric:tabular-nums}
 .empty{padding:24px;text-align:center;color:#b39a81}
 .status{text-align:center;font-size:11px;color:#ae987f;margin-top:12px;min-height:18px}
-footer{text-align:center;color:#b49a7e;font-size:11px;margin-top:22px}.contact-line{display:block;margin-top:5px;color:#9E7853}
+/* ตารางยศผู้พิทักษ์ฝันหวาน */
+.rank-guide {
+  width: 100%;
+  max-width: 780px;
+  margin: 26px auto 24px;
+  padding: 18px;
+  background: #fffaf0;
+  border: 2px solid #f1dfc8;
+  border-radius: 22px;
+  box-shadow: 0 6px 0 rgba(229,190,160,.2);
+}
+
+.rank-guide-title {
+  text-align: center;
+  font-family: "Mali","Prompt",sans-serif;
+  color: #9E7853;
+  font-size: clamp(19px,3vw,25px);
+  margin: 0 0 5px;
+}
+
+.rank-guide-subtitle {
+  text-align: center;
+  color: #b09376;
+  font-size: 12px;
+  margin: 0 0 15px;
+}
+
+.rank-guide-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: clamp(12px,2vw,15px);
+}
+
+.rank-guide-table th {
+  background: #FFF0C1;
+  color: #9E7853;
+  padding: 12px 10px;
+  text-align: left;
+}
+
+.rank-guide-table th:first-child {
+  border-radius: 12px 0 0 0;
+  width: 105px;
+}
+
+.rank-guide-table th:last-child {
+  border-radius: 0 12px 0 0;
+}
+
+.rank-guide-table td {
+  padding: 11px 10px;
+  border-bottom: 1px solid #f1dfd4;
+  color: #85664b;
+}
+
+.rank-guide-table tbody tr:nth-child(odd) {
+  background: #fffdf8;
+}
+
+.rank-guide-table tbody tr:nth-child(even) {
+  background: #fff5e8;
+}
+
+.rank-guide-table td:first-child {
+  color: #b47d48;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+  .rank-guide-table tbody td:first-child::after {
+  content: "";
+  display: inline-block;
+  width: 24px;
+  height: 24px;
+  margin-left: 5px;
+  vertical-align: middle;
+  background-image: url("a_clean_isolated_cute_cartoon_illustration_of_a.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.rank-guide-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+@media (max-width:520px) {
+  .rank-guide {
+    padding: 12px;
+    margin: 20px auto;
+  }
+
+  .rank-guide-table th,
+  .rank-guide-table td {
+    padding: 10px 7px;
+  }
+}
 @media(max-width:520px){
  .page{padding:0 12px 28px}
  .hero{border-radius:0 0 16px 16px}
